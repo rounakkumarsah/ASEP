@@ -106,11 +106,11 @@ graph TD
 ### 4.1 Docker Compose (Recommended)
 
 ```bash
-git clone [https://github.com/rounakkumarsah/ASEP.git](https://github.com/rounakkumarsah/ASEP.git)
+git clone https://github.com/rounakkumarsah/ASEP.git
 cd ASEP
 
 cp backend/.env.example backend/.env
-cp .env.example frontend/.env.local
+cp frontend/.env.example frontend/.env.local
 
 docker compose up -d --build
 
@@ -176,6 +176,6 @@ CI (`.github/workflows/security-scan.yml`) runs **7 automated gates**: `pip-audi
 ## 7. Author & License
 
 * **Author:** Rounak Kumar Sah ([@rounakkumarsah](https://github.com/rounakkumarsah) • [LinkedIn](https://www.linkedin.com/in/rounak-kumar-sah))
-* **License:** [MIT License](https://www.google.com/search?q=LICENSE)
+- **License:** [MIT License](LICENSE)
 
 
