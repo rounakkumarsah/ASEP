@@ -51,16 +51,8 @@
 
 ---
 
-## 2. Visual Previews
 
-### 2.1 Platform Control Plane
-<img src="docs/images/landing.png" alt="Platform Control Plane" width="100%" />
-
-### 2.2 Live Workspace, Task Stream & HITL Approvals
-<img src="docs/images/dashboard.png" alt="Live Workspace and HITL Approvals" width="100%" />
----
-
-## 3. System Architecture
+## 2. System Architecture
 
 ```mermaid
 graph TD
@@ -100,9 +92,9 @@ graph TD
 
 ---
 
-## 4. Quick Start
+## 3. Quick Start
 
-### 4.1 Docker Compose (Recommended)
+### 3.1 Docker Compose (Recommended)
 
 ```bash
 git clone https://github.com/rounakkumarsah/ASEP.git
@@ -127,7 +119,7 @@ done
 
 ```
 
-### 4.2 Local Development
+### 3.2 Local Development
 
 ```bash
 cd backend
@@ -149,7 +141,7 @@ npm run dev
 
 ---
 
-## 5. Security, BYOK & Production Guardrails
+## 4. Security, BYOK & Production Guardrails
 
 * **BYOK Encrypted Credential Vault:** Users can configure personal API keys (Gemini, Anthropic, OpenAI, Groq, OpenRouter) encrypted at rest with `Fernet` (`ASEP_KEY_VAULT_SECRET`), with platform-level fallback.
 * **Fail-Fast Environment Validation:** In `staging`/`production`, a Pydantic `model_validator` blocks startup if `DATABASE_URL`, `REDIS_URL`, or `SECRET_KEY` still contain localhost or default placeholder values.
@@ -157,7 +149,7 @@ npm run dev
 
 ---
 
-## 6. Automated Tests & CI Security Gates
+## 5. Automated Tests & CI Security Gates
 
 ```bash
 # Backend (555 passing pytest cases across 101 test files)
@@ -172,7 +164,7 @@ CI (`.github/workflows/security-scan.yml`) runs **7 automated gates**: `pip-audi
 
 ---
 
-## 7. Author & License
+## 6. Author & License
 
 * **Author:** Rounak Kumar Sah ([@rounakkumarsah](https://github.com/rounakkumarsah) • [LinkedIn](https://www.linkedin.com/in/rounak-kumar-sah))
 - **License:** [MIT License](LICENSE)
