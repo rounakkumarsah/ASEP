@@ -54,11 +54,10 @@
 ## 2. Visual Previews
 
 ### 2.1 Platform Control Plane
-[docs/images/landing.png]
+<img src="docs/images/landing.png" alt="Platform Control Plane" width="100%" />
 
 ### 2.2 Live Workspace, Task Stream & HITL Approvals
-[docs/images/dashboard.png]
-
+<img src="docs/images/dashboard.png" alt="Live Workspace and HITL Approvals" width="100%" />
 ---
 
 ## 3. System Architecture
